@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open-Ended Assessment: Force & Vectors</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Apply Inter font family */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Style for text inputs and textareas */
+        .form-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem; /* rounded-lg */
+            border: 1px solid #D1D5DB; /* border-gray-300 */
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: #4F46E5; /* focus:border-indigo-600 */
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.3); /* focus:ring-indigo-300 */
+        }
+        
+        /* Style for the report answer boxes */
+        .answer-box {
+            padding: 1rem;
+            border-radius: 0.5rem;
+            border: 1px solid #E5E7EB; /* border-gray-200 */
+            background-color: #F9FAFB; /* bg-gray-50 */
+            min-height: 80px;
+            white-space: pre-wrap; /* This preserves newlines from textareas */
+            overflow-wrap: break-word;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900 antialiased">
+
+    <!-- Main Container -->
+    <div class="container mx-auto max-w-4xl px-4 py-8 md:py-12">
+
+        <!-- Header -->
+        <header class="text-center mb-8 md:mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-indigo-700">Open-Ended Assessment: Resultant Force and Vectors</h1>
+            <p class="text-lg text-gray-600 mt-2">Test your application and analysis skills.</p>
+        </header>
+
+        <!-- Assessment Container -->
+        <div id="assessment-container" class="bg-white p-6 md:p-10 rounded-2xl shadow-xl">
+            <form id="assessment-form" class="space-y-10">
+
+                <!-- Instructions -->
+                <div class="bg-indigo-50 p-5 rounded-lg border border-indigo-200">
+                    <h3 class="text-lg font-semibold text-indigo-800">Instructions</h3>
+                    <p class="text-indigo-700 mt-1">Answer all questions in the space provided. For mathematical problems, show your working and state your final answer clearly.</p>
+                </div>
+
+                <!-- Section 1: Knowledge Recall -->
+                <div>
+                    <h2 class="text-2xl font-semibold text-indigo-600 border-b-2 border-indigo-200 pb-2 mb-6">
+                        Q 1-4: Knowledge Recall (One or Two Word Answers)
+                    </h2>
+                    
+                    <div class="space-y-6">
+                        <!-- Question 1 -->
+                        <div>
+                            <label for="q1" class="block text-lg font-medium mb-2"><span class="font-bold">Question 1:</span> In physics, what is the standard SI unit used to measure the magnitude of a force?</label>
+                            <input type="text" id="q1" name="q1" class="form-input" placeholder="Your answer...">
+                        </div>
+                        
+                        <!-- Question 2 -->
+                        <div>
+                            <label for="q2" class="block text-lg font-medium mb-2"><span class="font-bold">Question 2:</span> Name the category of physical quantities, such as Time or Length, which are defined solely by their magnitude.</label>
+                            <input type="text" id="q2" name="q2" class="form-input" placeholder="Your answer...">
+                        </div>
+
+                        <!-- Question 3 -->
+                        <div>
+                            <label for="q3" class="block text-lg font-medium mb-2"><span class="font-bold">Question 3:</span> What specific directional arrangement of two forces requires the use of the Pythagorean theorem to find the magnitude of the resultant force?</label>
+                            <input type="text" id="q3" name="q3" class="form-input" placeholder="Your answer...">
+                        </div>
+
+                        <!-- Question 4 -->
+                        <div>
+                            <label for="q4" class="block text-lg font-medium mb-2"><span class="font-bold">Question 4:</span> If an object is already moving, what is the motion of the object if the resultant force acting upon it is zero?</label>
+                            <input type="text" id="q4" name="q4" class="form-input" placeholder="Your answer...">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 2: Mathematical Application -->
+                <div>
+                    <h2 class="text-2xl font-semibold text-indigo-600 border-b-2 border-indigo-200 pb-2 mb-6">
+                        Q 5-7: Simple Mathematical Application Problems
+                    </h2>
+                    
+                    <div class="space-y-6">
+                        <!-- Question 5 -->
+                        <div>
+                            <label for="q5" class="block text-lg font-medium mb-2"><span class="font-bold">Question 5:</span> A rope is being pulled by two individuals on the same team. Individual A pulls with a force of 25 N to the left, and Individual B pulls with 15 N also to the left. Calculate the magnitude of the resultant force acting on the rope.</label>
+                            <textarea id="q5" name="q5" rows="4" class="form-input" placeholder="Show your calculation and final answer..."></textarea>
+                        </div>
+                        
+                        <!-- Question 6 -->
+                        <div>
+                            <label for="q6" class="block text-lg font-medium mb-2"><span class="font-bold">Question 6:</span> A box is being pushed across the floor. Person 1 pushes to the right with a force of 40 N, and the friction of the floor opposes the motion with a force of 12 N to the left. Calculate the magnitude and state the direction of the resultant force.</label>
+                            <textarea id="q6" name="q6" rows="4" class="form-input" placeholder="Show your calculation and final answer..."></textarea>
+                        </div>
+
+                        <!-- Question 7 -->
+                        <div>
+                            <label for="q7" class="block text-lg font-medium mb-2"><span class="font-bold">Question 7:</span> An object is subjected to two forces acting perpendicularly: 5 N acting upward and 12 N acting to the right. Calculate the magnitude of the resultant force that affects the object's motion.</label>
+                            <textarea id="q7" name="q7" rows="4" class="form-input" placeholder="Show your calculation and final answer..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 3: Tabular Data Analysis -->
+                <div>
+                    <h2 class="text-2xl font-semibold text-indigo-600 border-b-2 border-indigo-200 pb-2 mb-6">
+                        Q 8-10: Tabular Data Analysis
+                    </h2>
+
+                    <!-- Data Table -->
+                    <div class="mb-6 overflow-x-auto">
+                        <p class="mb-2 text-gray-700">The table below shows pairs of forces acting simultaneously on three different objects (A, B, and C).</p>
+                        <table class="w-full min-w-[600px] border border-gray-300 rounded-lg shadow-sm">
+                            <thead class="bg-gray-100">
+                                <tr>
+                                    <th class="p-3 text-left text-sm font-semibold text-gray-700 uppercase tracking-wider">Object</th>
+                                    <th class="p-3 text-left text-sm font-semibold text-gray-700 uppercase tracking-wider">Force 1 (F<sub>1</sub>)</th>
+                                    <th class="p-3 text-left text-sm font-semibold text-gray-700 uppercase tracking-wider">Force 2 (F<sub>2</sub>)</th>
+                                    <th class="p-3 text-left text-sm font-semibold text-gray-700 uppercase tracking-wider">Directional Relationship</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200 bg-white">
+                                <tr>
+                                    <td class="p-3 font-medium">A</td>
+                                    <td class="p-3">10 N</td>
+                                    <td class="p-3">10 N</td>
+                                    <td class="p-3">Opposite Directions</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">B</td>
+                                    <td class="p-3">3 N</td>
+                                    <td class="p-3">7 N</td>
+                                    <td class="p-3">Same Direction</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium">C</td>
+                                    <td class="p-3">24 N</td>
+                                    <td class="p-3">10 N</td>
+                                    <td class="p-3">Opposite Directions</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <!-- Question 8 -->
+                        <div>
+                            <label for="q8" class="block text-lg font-medium mb-2"><span class="font-bold">Question 8:</span> Which object(s) in the table will experience a resultant force of zero Newtons, and what does this imply about the object's acceleration?.</label>
+                            <textarea id="q8" name="q8" rows="4" class="form-input" placeholder="Your analysis and answer..."></textarea>
+                        </div>
+                        
+                        <!-- Question 9 -->
+                        <div>
+                            <label for="q9" class="block text-lg font-medium mb-2"><span class="font-bold">Question 9:</span> Calculate the resultant force magnitude acting on Object B.</label>
+                            <textarea id="q9" name="q9" rows="4" class="form-input" placeholder="Show your calculation and final answer..."></textarea>
+                        </div>
+
+                        <!-- Question 10 -->
+                        <div>
+                            <label for="q10" class="block text-lg font-medium mb-2"><span class="font-bold">Question 10:</span> If the 10 N force on Object C is acting to the right, what is the magnitude and resulting direction of the resultant force on Object C?.</label>
+                            <textarea id="q10" name="q10" rows="4" class="form-input" placeholder="Show your calculation, direction, and final answer..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Submit Button -->
+                <div class="text-center mt-10">
+                    <button type="button" id="submit-btn" class="w-full md:w-auto bg-indigo-600 text-white font-bold text-lg py-4 px-10 rounded-lg shadow-lg hover:bg-indigo-700 transition-all transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-indigo-300">
+                        View Answer Key & Report
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- Report Container (Initially Hidden) -->
+        <div id="report-container" class="hidden bg-white p-6 md:p-10 rounded-2xl shadow-xl mt-12">
+            <div class="flex flex-col md:flex-row justify-between items-center border-b-2 border-gray-200 pb-4 mb-6">
+                <h2 class="text-3xl font-bold text-indigo-700 mb-4 md:mb-0">Assessment Report</h2>
+                <button type="button" id="try-again-btn" class="w-full md:w-auto bg-gray-600 text-white font-bold py-2 px-6 rounded-lg shadow-md hover:bg-gray-700 transition-all focus:outline-none focus:ring-2 focus:ring-gray-400">
+                    Take Again
+                </button>
+            </div>
+
+            <!-- Score Summary -->
+            <div class="text-center bg-indigo-50 p-6 rounded-lg mb-8">
+                <p class="text-lg text-gray-700">Review your answers below against the model answer key to self-assess your understanding.</p>
+            </div>
+
+            <!-- Detailed Breakdown -->
+            <h3 class="text-2xl font-semibold text-gray-800 mb-6">Side-by-Side Comparison</h3>
+            <div id="report-details" class="space-y-8">
+                <!-- Report items will be injected here by JavaScript -->
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // --- ANSWER KEY DATA ---
+        // Store all questions and model answers for the report.
+        const answerKeyData = {
+            q1: {
+                question: "In physics, what is the standard SI unit used to measure the magnitude of a force?",
+                answer: "Newton (N)\n\nExplanation: The standard unit for measuring the strength or magnitude of a push or pull (force) is the newton, abbreviated N."
+            },
+            q2: {
+                question: "Name the category of physical quantities, such as Time or Length, which are defined solely by their magnitude.",
+                answer: "Scalar (or Scalar quantities)\n\nExplanation: Quantities that have only magnitude, such as mass, length, or speed, are called scalar quantities."
+            },
+            q3: {
+                question: "What specific directional arrangement of two forces requires the use of the Pythagorean theorem to find the magnitude of the resultant force?",
+                answer: "Perpendicular (or Right Angle / 90°)\n\nExplanation: When forces act at a 90° angle to each other, the magnitude of the resultant force must be calculated using the Pythagorean Theorem."
+            },
+            q4: {
+                question: "If an object is already moving, what is the motion of the object if the resultant force acting upon it is zero?",
+                answer: "Constant velocity (or Continues moving at the same speed/direction)\n\nExplanation: If the resultant force is 0 N (balanced forces), there is no change in motion. If the object is moving, it continues moving at a constant velocity."
+            },
+            q5: {
+                question: "A rope is being pulled by two individuals on the same team. Individual A pulls with a force of 25 N to the left, and Individual B pulls with 15 N also to the left. Calculate the magnitude of the resultant force acting on the rope.",
+                answer: "Calculation: The forces are in the same direction, so the magnitudes are added.\nF\u208B = 25 N + 15 N = 40 N\n\nAnswer: 40 N (to the left)."
+            },
+            q6: {
+                question: "A box is being pushed across the floor. Person 1 pushes to the right with a force of 40 N, and the friction of the floor opposes the motion with a force of 12 N to the left. Calculate the magnitude and state the direction of the resultant force.",
+                answer: "Calculation: The forces are in opposite directions, so the smaller force is subtracted from the larger one.\nF\u208B = 40 N - 12 N = 28 N\n\nDirection: The resultant force acts in the direction of the larger force.\n\nAnswer: 28 N to the right."
+            },
+            q7: {
+                question: "An object is subjected to two forces acting perpendicularly: 5 N acting upward and 12 N acting to the right. Calculate the magnitude of the resultant force that affects the object's motion.",
+                answer: "Calculation: The forces are perpendicular, so the Pythagorean theorem is used.\nF\u208B = \u221A(F\u2081\u00B2 + F\u2082\u00B2)\nF\u208B = \u221A(5\u00B2 + 12\u00B2) = \u221A(25 + 144) = \u221A(169) = 13 N\n\nAnswer: 13 N"
+            },
+            q8: {
+                question: "Which object(s) in the table will experience a resultant force of zero Newtons, and what does this imply about the object's acceleration?.",
+                answer: "Analysis: Object A has two forces (10 N and 10 N) acting in opposite directions. When equal forces act oppositely, they are balanced and cancel out.\nCalculation: 10 N - 10 N = 0 N\n\nImplication: A resultant force of zero means the object will experience no acceleration.\n\nAnswer: Object A. This implies the object will experience no acceleration (or no change in motion)."
+            },
+            q9: {
+                question: "Calculate the resultant force magnitude acting on Object B.",
+                answer: "Analysis: Object B has two forces (3 N and 7 N) acting in the same direction. Forces in the same direction are added together.\nCalculation: F\u208B = 3 N + 7 N = 10 N\n\nAnswer: 10 N"
+            },
+            q10: {
+                question: "If the 10 N force on Object C is acting to the right, what is the magnitude and resulting direction of the resultant force on Object C?.",
+                answer: "Analysis: Object C has two forces (24 N and 10 N) in opposite directions. The resultant force is the difference. The 10 N force is right, so the larger 24 N force must be left.\nCalculation: F\u208B = 24 N - 10 N = 14 N\n\nDirection: The resultant force acts in the direction of the larger force (24 N), which is to the left.\n\nAnswer: 14 N to the left."
+            }
+        };
+
+        // --- DOM Elements ---
+        const assessmentContainer = document.getElementById('assessment-container');
+        const reportContainer = document.getElementById('report-container');
+        const submitBtn = document.getElementById('submit-btn');
+        const tryAgainBtn = document.getElementById('try-again-btn');
+        const assessmentForm = document.getElementById('assessment-form');
+        const reportDetails = document.getElementById('report-details');
+
+        // --- Event Listeners ---
+        document.addEventListener('DOMContentLoaded', () => {
+            submitBtn.addEventListener('click', showReport);
+            tryAgainBtn.addEventListener('click', resetAssessment);
+        });
+
+        // --- Functions ---
+
+        /**
+         * Generates and displays the self-assessment report.
+         */
+        function showReport() {
+            const formData = new FormData(assessmentForm);
+            let reportHTML = '';
+            const totalQuestions = Object.keys(answerKeyData).length;
+
+            // Loop through each question to build the report
+            for (let i = 1; i <= totalQuestions; i++) {
+                const qKey = `q${i}`;
+                const questionData = answerKeyData[qKey];
+                const userAnswer = formData.get(qKey).trim() || '<span class="italic text-gray-500">No answer provided</span>';
+                const modelAnswer = questionData.answer;
+
+                // Generate the HTML for this question's report card
+                reportHTML += `
+                    <div class="p-5 rounded-lg border-2 border-gray-200 bg-white shadow-sm">
+                        <p class="text-lg font-bold text-gray-900 mb-4">Question ${i}</p>
+                        <p class="text-md font-medium text-gray-800 mb-4">${questionData.question}</p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                            <!-- User's Answer -->
+                            <div>
+                                <h4 class="text-md font-semibold text-gray-700 mb-2">Your Answer:</h4>
+                                <div class="answer-box">${userAnswer}</div>
+                            </div>
+                            
+                            <!-- Model Answer -->
+                            <div>
+                                <h4 class="text-md font-semibold text-green-700 mb-2">Model Answer:</h4>
+                                <div class="answer-box bg-green-50 border-green-200 text-green-900">${modelAnswer}</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Inject the detailed report HTML
+            reportDetails.innerHTML = reportHTML;
+
+            // Show the report and hide the assessment
+            assessmentContainer.classList.add('hidden');
+            reportContainer.classList.remove('hidden');
+
+            // Scroll to the top of the report
+            window.scrollTo({ top: reportContainer.offsetTop - 20, behavior: 'smooth' });
+        }
+
+        /**
+         * Resets the assessment to its initial state.
+         */
+        function resetAssessment() {
+            // Reset form (clears inputs and textareas)
+            assessmentForm.reset();
+
+            // Clear the report details
+            reportDetails.innerHTML = '';
+
+            // Show the assessment and hide the report
+            reportContainer.classList.add('hidden');
+            assessmentContainer.classList.remove('hidden');
+
+            // Scroll to the top of the page
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+    </script>
+</body>
+</html>
